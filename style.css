@@ -116,3 +116,8 @@ nav button:active{transform:scale(.96)}
 #rod{cursor:ns-resize}
 #wt.drag rect{stroke:#f2cf3f;stroke-width:3}
 #wt.drag{filter:drop-shadow(0 0 5px #f2cf3f)}
+/* invitation à installer l'application */
+#inst{position:absolute;left:12px;right:12px;top:8px;z-index:8;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 14px;border-radius:18px;background:var(--tex),#3b3d46;color:#fff;font-size:.8rem;font-weight:700;box-shadow:0 5px 0 #0004,0 10px 24px #0005}
+#inst span{flex:1;min-width:0}
+#inst .btn{min-height:38px;padding:4px 12px;background:var(--tex),#f2cf3f;color:#3b3d46;box-shadow:0 3px 0 #b99a14}
+#instx{border:0;background:none;color:#fff;font-size:1.1rem;padding:6px 8px}
